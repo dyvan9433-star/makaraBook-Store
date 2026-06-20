@@ -1,0 +1,6 @@
+{
+  "name": "Dunki Bookstore",
+  "description": "An elegant, premium e-commerce online bookstore featuring curated books, dynamic shopping cart integrations, countdown sales, detailed previews, customizable genres, and a complete check-out flow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
